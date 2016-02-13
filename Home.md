@@ -1,1 +1,1 @@
-Welcome to the nodeCents wiki!
+http://crosshj.github.io/nodeCents/ - public site
